@@ -27,3 +27,11 @@ Welcome to the node-microframework wiki!
    * [[Application]]
    * [[ApplicationOptions]]
 * [[KernelInterface]]
+
+## Dependencies 
+
+* [[oauth]]
+* [[sequelize]]
+* [[socket.io]]
+* [[cors]]
+* [[forms]]
