@@ -15,3 +15,15 @@ Welcome to the node-microframework wiki!
   * [[Put]]
   * [[Delete]]
   * [[WithRouter]]
+
+## Core elements 
+
+* [[Module]]
+* [[Logger]]
+* [[EventSubscriber]]
+* [[BaseController]]
+* [[Container]]
+* Application
+   * [[Application]]
+   * [[ApplicationOptions]]
+* [[KernelInterface]]
