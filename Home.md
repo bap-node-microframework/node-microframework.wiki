@@ -1,6 +1,5 @@
-Welcome to the node-microframework wiki!
+This micro framework is based on express4 and add sugar to build one typescripted app
 
-* [[Introduction]]
 * [[How to setup]]
 
 ## Decorators
