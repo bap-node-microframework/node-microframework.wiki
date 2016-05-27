@@ -11,5 +11,5 @@ If post is not found will return a 404 without enter in the controller.
 
 Options :
 
-* filterBy : An associated object with columns => param name or and array of params 
-* model : The container.model 
+* **filterBy** : An associated object with columns => param name or and array of params 
+* **model** : The container.model 
