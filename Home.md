@@ -1,5 +1,6 @@
 Welcome to the node-microframework wiki!
 
+* [[Introduction]]
 * [[How to setup]]
 
 ## Decorators
